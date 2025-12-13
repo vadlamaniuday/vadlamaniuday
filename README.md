@@ -1,5 +1,5 @@
 # 💫 About Me:
-I'm currently learning Cross Platform Mobile Development (using Flutter) and Machine Learning
+I'm currently learning Python Backends and Machine Learning
 
 
 ## 🌐 Socials:
