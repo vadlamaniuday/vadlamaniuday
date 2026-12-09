@@ -59,8 +59,10 @@ I'm a backend and automation engineer based in Pune. I build the systems that ke
 ## 📊 GitHub Stats
 
 <div align="center">
+  <img src="https://img.shields.io/github/followers/vadlamaniuday?style=for-the-badge&logo=github&color=2c5364" alt="GitHub followers" />
+  <img src="https://img.shields.io/github/stars/vadlamaniuday?style=for-the-badge&logo=github&color=2c5364" alt="GitHub stars" />
+  <br/><br/>
   <img height="170" src="https://streak-stats.demolab.com/?user=vadlamaniuday&theme=tokyonight&hide_border=true" alt="GitHub streak stats" />
-  <img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=vadlamaniuday&layout=compact&theme=tokyonight&hide_border=true" alt="Top languages" />
 </div>
 
 ---
