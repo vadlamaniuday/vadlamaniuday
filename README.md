@@ -1,88 +1,85 @@
-<img src="https://capsule-render.vercel.app/api?type=waving&height=200&color=gradient&customColorList=6,11,20,29&text=Vadlamani%20Uday%20Kumar&fontSize=48&fontColor=fff&animation=twinkling&fontAlignY=35&desc=Rewards%2C%20Ops%20and%20Tech%20Enablement%20Analyst%20%7C%7C%20AkzoNobel&descSize=18&descAlignY=55&textBg=false"/>
-
-<p align="center">
-  <a href="https://komarev.com/ghpvc/?username=vadlamaniuday">
-    <img src="https://komarev.com/ghpvc/?username=vadlamaniuday&label=Profile%20views&color=00FFFF&style=flat-square" alt="vadlamaniuday's profile views" />
-  </a>
-</p>
-
-## 📌 About Me
-- Backend and Automation Engineer, Pune. I built the systems that keeps operations running: Python Services, Data Pipelines, Internal Tools and the links between enterprise platforms and thier APIs.
-- Currently learning AI Engineering and Databricks.
-
-
-## 📊 GitHub Stats & Trophies
-<p align="center">
-  <img src="https://trophy.ryglcloud.net/?username=vadlamaniuday&theme=github_dark&no-frame=true&no-bg=true&margin-w=4&cache_seconds=86400" alt="Vadlamani Uday Kumar's GitHub Trophies" />
-</p>
-
-
-## 🛠️ Languages & Tools
-
-<h3 align="center">Programming Languages</h3>
-<p align="center">
-  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/javascript/javascript-original.svg" alt="JavaScript" width="40" />
-  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/python/python-original.svg" alt="Python" width="40" />
-
-</p>
-
-<h3 align="center">Frontend</h3>
-<p align="center">
-  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/react/react-original.svg" alt="React" width="40" />
-  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/vuejs/vuejs-original.svg" alt="Vue.js" width="40" />
-  <img src="https://cdn.worldvectorlogo.com/logos/nextjs-2.svg" alt="Next.js" width="40" />
-  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/html5/html5-original.svg" alt="HTML5" width="40" />
-  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/css3/css3-original.svg" alt="CSS3" width="40" />
-  <img src="https://www.vectorlogo.zone/logos/tailwindcss/tailwindcss-icon.svg" alt="Tailwind CSS" width="40" />
-
-</p>
-
-<h3 align="center">Backend</h3>
-<p align="center">
-  <img src="https://cdn.worldvectorlogo.com/logos/django.svg" alt="Django" width="40" />
-  <img src="https://www.vectorlogo.zone/logos/palletsprojects_flask/palletsprojects_flask-ar21.svg" alt="Flask" width="40" />
-
-</p>
-
-<h3 align="center">Database</h3>
-<p align="center">
-  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/mysql/mysql-original.svg" alt="MySQL" width="40" />
-  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/postgresql/postgresql-original.svg" alt="PostgreSQL" width="40" />
-  <img src="https://www.vectorlogo.zone/logos/sqlite/sqlite-icon.svg" alt="SQLite" width="40" />
-
-</p>
-
-<h3 align="center">DevOps & Cloud</h3>
-<p align="center">
-  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/docker/docker-original.svg" alt="Docker" width="40" />
-  <img src="https://www.vectorlogo.zone/logos/google_cloud/google_cloud-icon.svg" alt="Google Cloud" width="40" />
-  <img src="https://www.vectorlogo.zone/logos/microsoft_azure/microsoft_azure-icon.svg" alt="Azure" width="40" />
-
-</p>
-
-<h3 align="center">Tools</h3>
-<p align="center">
-  <img src="https://www.vectorlogo.zone/logos/git-scm/git-scm-icon.svg" alt="Git" width="40" />
-  <img src="https://www.vectorlogo.zone/logos/visualstudio_code/visualstudio_code-icon.svg" alt="VS Code" width="40" />
-  <img src="https://www.vectorlogo.zone/logos/getpostman/getpostman-icon.svg" alt="Postman" width="40" />
-  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/webpack/webpack-original.svg" alt="Webpack" width="40" />
-  <img src="https://www.vectorlogo.zone/logos/vitejsdev/vitejsdev-icon.svg" alt="Vite" width="40" />
-
-</p>
-
-## 🔗 Connect with Me
-<p align="center">
-  <a href="https://www.linkedin.com/in/vadlamani-uday-095755208/">
-    <img src="https://raw.githubusercontent.com/gauravghongde/social-icons/master/SVG/Color/LinkedIN.svg" alt="LinkedIn" width="40" />
-  </a>&nbsp;&nbsp;
-  <a href="mailto:vadlamaniuday04@gmail.com">
-    <img src="https://raw.githubusercontent.com/gauravghongde/social-icons/master/SVG/Color/Gmail.svg" alt="Gmail" width="40" />
-  </a>
-</p>
-
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/cyprieng/github-breakout/main/example/dark.svg" />
-  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/cyprieng/github-breakout/main/example/light.svg" />
-  <img alt="Breakout Game" src="https://raw.githubusercontent.com/cyprieng/github-breakout/main/example/light.svg" />
-</picture>
-
+<div align="center">
+ 
+<img src="https://capsule-render.vercel.app/api?type=waving&height=220&color=0:0f2027,50:203a43,100:2c5364&text=Vadlamani%20Uday%20Kumar&fontSize=46&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=Backend%20%26%20Automation%20Engineer&descSize=20&descAlignY=58" alt="Vadlamani Uday Kumar banner" />
+ 
+<a href="https://git.io/typing-svg">
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=20&duration=3000&pause=1000&color=2DD4BF&center=true&vCenter=true&width=620&lines=Python+services+%7C+Data+pipelines;Internal+tools+%26+enterprise+API+integrations;Currently+learning+AI+Engineering+%26+Databricks" alt="Typing SVG" />
+</a>
+ 
+<br/>
+ 
+<a href="https://www.linkedin.com/in/vadlamani-uday-095755208/">
+  <img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
+</a>
+<a href="mailto:vadlamaniuday04@gmail.com">
+  <img src="https://img.shields.io/badge/Email-Contact-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" />
+</a>
+<img src="https://img.shields.io/badge/Based%20in-Pune%2C%20India-2DD4BF?style=for-the-badge&logo=googlemaps&logoColor=white" alt="Pune, India" />
+ 
+</div>
+ 
+---
+ 
+## 👋 About Me
+ 
+I'm a backend and automation engineer based in Pune. I build the systems that keep operations running: Python services, data pipelines, internal tools, and the integrations that connect enterprise platforms through their APIs.
+ 
+- 🔧 Building: reliable services and automations that remove manual work
+- 🌱 Learning: AI Engineering and Databricks
+- 💬 Ask me about: Python, API integrations, data pipelines, process automation
+ 
+---
+ 
+## 🚀 Featured Projects
+ 
+<!-- Replace the placeholders below with your real projects, then delete this comment. -->
+ 
+| Project | What it does | Stack |
+|---|---|---|
+| **[Project Name](https://github.com/vadlamaniuday/your-repo)** | One line on the problem it solves and the result | Python, PostgreSQL |
+| **[Project Name](https://github.com/vadlamaniuday/your-repo)** | One line on the problem it solves and the result | Flask, Docker |
+| **[Project Name](https://github.com/vadlamaniuday/your-repo)** | One line on the problem it solves and the result | Python, REST APIs |
+ 
+---
+ 
+## 🛠️ Tech Stack
+ 
+**Languages**<br/>
+<img src="https://skillicons.dev/icons?i=python,js,html,css&theme=dark" alt="Languages" />
+ 
+**Backend & APIs**<br/>
+<img src="https://skillicons.dev/icons?i=django,flask&theme=dark" alt="Backend" />
+ 
+**Frontend**<br/>
+<img src="https://skillicons.dev/icons?i=react,vue,nextjs,tailwind,vite,webpack&theme=dark" alt="Frontend" />
+ 
+**Databases**<br/>
+<img src="https://skillicons.dev/icons?i=mysql,postgres,sqlite&theme=dark" alt="Databases" />
+ 
+**DevOps & Cloud**<br/>
+<img src="https://skillicons.dev/icons?i=docker,azure,gcp&theme=dark" alt="DevOps and Cloud" />
+ 
+**Tools**<br/>
+<img src="https://skillicons.dev/icons?i=git,vscode,postman&theme=dark" alt="Tools" />
+ 
+**Currently learning**<br/>
+<img src="https://img.shields.io/badge/Databricks-FF3621?style=for-the-badge&logo=databricks&logoColor=white" alt="Databricks" />
+<img src="https://img.shields.io/badge/AI%20Engineering-6D28D9?style=for-the-badge&logo=openai&logoColor=white" alt="AI Engineering" />
+ 
+---
+ 
+## 📊 GitHub Stats
+ 
+<div align="center">
+  <img height="170" src="https://github-readme-stats.vercel.app/api?username=vadlamaniuday&show_icons=true&theme=tokyonight&hide_border=true&count_private=true" alt="GitHub stats" />
+  <img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=vadlamaniuday&layout=compact&theme=tokyonight&hide_border=true" alt="Top languages" />
+</div>
+ 
+---
+ 
+<div align="center">
+ 
+<img src="https://capsule-render.vercel.app/api?type=waving&height=100&color=0:2c5364,50:203a43,100:0f2027&section=footer" alt="footer" />
+ 
+</div>
+ 
